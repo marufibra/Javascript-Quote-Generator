@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /*the width/height = border + padding */
+    /* box-sizing: content-box; this is the default;border and padding adds to the physical width/height*/
+    /* the width/height only applies to the content */
+    font-family: 'Lato',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;/*  1vh = 1% of browsers visible/viewport height */
+    /* height = 100% is 100% of its parent element */
+    text-align: center;/* span,text,buttons will be centered */
+    background: url("img/library.jpg") no-repeat center center /cover;
+    /* url("img/library.jpg") → sets the image: background-image
+    no-repeat → prevents tiling: background-repeat
+    center center → centers image horizontally & vertically:background-position
+    /cover → scales the image to cover the element:background-size */
+}
+
+.container{
+    width: 550px;
+    /* height: 450px */
+}
+.header{
+    font-size: 1.2em;
+    border: solid 2px #fff;
+    color:#fff;
+    background-color: #262626;
+    padding: 5px;
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+.main-content{
+    width:100%;
+    height:300px;
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 50px 40px;
+    box-shadow: 0 0 10px ;
+    /* 0 → no horizontal/x offset → shadow is centered horizontally negative, offset to left positive offset to left
+    0 → no vertical/y offset → shadow is centered vertically
+    10px → blur radius → gives a soft glow
+    color → omitted → browser uses default (usually black at ~40% opacity) */
+}
+
+.main-content .text-area{
+    font-size: 1.5rem; /* 1rem = font-size of root element i.e <html> and default font is 16px */
+
+    line-height:1.5;
+    /* When you give it a unitless number (like 1.5), it multiplies the element’s font size. */
+}
+
+.main-content .person{
+    font-size: 1.6rem;
+    color:red;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.button-area button{
+    background-color: #262626;
+    color: #fff;
+    font-size: 1.3rem;
+    padding: 10px 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+.button-area button:active{
+    background-color: lightblue;
+}
